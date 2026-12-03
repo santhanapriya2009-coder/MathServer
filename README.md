@@ -101,7 +101,7 @@ h1 {
 
 
 ## HOMEPAGE:
-<img width="1162" height="242" alt="img1" src="https://github.com/user-attachments/assets/5b54384b-a6d1-44dd-bf67-4aecc208e52d" />
+<img width="857" height="452" alt="img2" src="https://github.com/user-attachments/assets/689788e1-dde7-4994-8008-0b761353d2b3" />
 
 
 
